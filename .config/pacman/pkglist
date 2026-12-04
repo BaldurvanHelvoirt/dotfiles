@@ -53,7 +53,6 @@ noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
 noto-fonts-extra
-npm
 nvidia-open-dkms
 openssh
 otf-font-awesome
@@ -64,7 +63,6 @@ pipewire
 pipewire-alsa
 pipewire-jack
 pipewire-pulse
-pnpm
 protontricks
 qt5-wayland
 qt6ct
